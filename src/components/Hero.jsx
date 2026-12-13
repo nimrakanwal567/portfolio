@@ -86,8 +86,18 @@ const Hero = () => {
   return (
     <section
       id="about"
-      className="min-h-screen bg-[#191f36] flex flex-col md:flex-row items-center justify-between gap-10 px-6 sm:px-10 lg:px-20 py-24 overflow-hidden"
+      className="min-h-screen bg-[#400f50] flex flex-col md:flex-row items-center justify-between gap-10 px-6 sm:px-10 lg:px-20 py-24 overflow-hidden"
     >
+
+
+      {/* Right Image */}
+      <div className="w-full md:w-1/2 flex justify-center md:justify-end">
+        <img
+          src="pic.jpeg"
+          alt="Adeela"
+          className="w-3/4 sm:w-2/3 md:w-full max-w-md h-auto rounded-2xl object-cover"
+        />
+      </div>
 
       {/* Left Content */}
       <div className="w-full md:w-1/2 flex flex-col items-center text-center md:items-start md:text-left">
@@ -96,12 +106,12 @@ const Hero = () => {
           Hi, Myself
         </h3>
 
-        <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-[#59B2F4] mt-2">
-          Adeela
+        <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-[#d859f4] mt-2">
+          Nimra Kanwal
         </h1>
 
         <h3 className="text-2xl sm:text-3xl font-bold text-white mt-3">
-          I'm <span className="text-[#59B2F4]">Frontend Developer</span>
+          I'm <span className="text-[#bb7de5]">Frontend Developer</span>
         </h3>
 
         <p className="text-base sm:text-md text-white leading-relaxed mt-5 max-w-xl">
@@ -140,21 +150,14 @@ const Hero = () => {
         <a
           href="/Adeela-CV.pdf"
           download
-          className="mt-8 px-8 py-3 bg-[#59B2F4] text-[#191f36] rounded-full font-semibold text-lg shadow-lg shadow-blue-500/30 hover:shadow-none transition"
+          className="mt-8 px-8 py-3 bg-[#b959f4] text-[#191f36] rounded-full font-semibold text-lg shadow-lg shadow-blue-500/30 hover:shadow-none transition"
         >
           Download CV
         </a>
 
       </div>
 
-      {/* Right Image */}
-      <div className="w-full md:w-1/2 flex justify-center md:justify-end">
-        <img
-          src="/Images/pic3.jpg"
-          alt="Adeela"
-          className="w-3/4 sm:w-2/3 md:w-full max-w-md h-auto rounded-2xl object-cover"
-        />
-      </div>
+      
 
     </section>
   );

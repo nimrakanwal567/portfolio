@@ -6,7 +6,7 @@ const Contact = () => {
       className="min-h-screen bg-[#191f36] px-6 sm:px-10 lg:px-20 py-24"
     >
       <h2 className="text-4xl sm:text-5xl font-bold text-center text-white mb-12">
-        Contact <span className="text-[#59B2F4]">Me</span>
+        Contact <span className="text-[#bb59f4]">Me</span>
       </h2>
 
       <form
@@ -48,7 +48,7 @@ const Contact = () => {
         <div className="text-center">
           <button
             type="submit"
-            className="bg-[#59B2F4] text-[#191f36] font-semibold px-10 py-3 rounded-full hover:bg-white transition duration-300 shadow-lg"
+            className="bg-[#da59f4] text-[#191f36] font-semibold px-10 py-3 rounded-full hover:bg-white transition duration-300 shadow-lg"
           >
             Send Message
           </button>

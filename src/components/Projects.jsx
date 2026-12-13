@@ -43,7 +43,7 @@ const Portfolio = () => {
 
       {/* Heading */}
       <h2 className="text-4xl sm:text-5xl font-bold text-center text-white mb-12">
-        Latest <span className="text-[#59B2F4]">Projects</span>
+        Latest <span className="text-[#9c59f4]">Projects</span>
       </h2>
 
       {/* Portfolio Container */}

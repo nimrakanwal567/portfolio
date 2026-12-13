@@ -32,7 +32,7 @@ const Services = () => {
 
           <a
             href="#"
-            className="inline-block px-8 py-3 bg-[#59B2F4] text-[#191f36] rounded-full font-semibold hover:shadow-lg hover:shadow-blue-400/30 transition"
+            className="inline-block px-8 py-3 bg-[#d259f4] text-[#191f36] rounded-full font-semibold hover:shadow-lg hover:shadow-blue-400/30 transition"
           >
             Read More
           </a>
@@ -56,7 +56,7 @@ const Services = () => {
 
           <a
             href="#"
-            className="inline-block px-8 py-3 bg-[#59B2F4] text-[#191f36] rounded-full font-semibold hover:shadow-lg hover:shadow-blue-400/30 transition"
+            className="inline-block px-8 py-3 bg-[#b959f4] text-[#191f36] rounded-full font-semibold hover:shadow-lg hover:shadow-blue-400/30 transition"
           >
             Read More
           </a>
@@ -66,7 +66,7 @@ const Services = () => {
         {/* Service 3 */}
         <div className="bg-[#262B40] p-8 rounded-3xl text-center border-2 border-transparent hover:border-[#59B2F4] hover:scale-105 transition duration-300">
 
-          <i className="fa-solid fa-code-branch text-5xl text-[#59B2F4]"></i>
+          <i className="fa-solid fa-code-branch text-5xl text-[#ac59f4]"></i>
 
           <h3 className="text-2xl font-bold text-white mt-5 mb-4">
             Bootstrap Customization
@@ -79,7 +79,7 @@ const Services = () => {
 
           <a
             href="#"
-            className="inline-block px-8 py-3 bg-[#59B2F4] text-[#191f36] rounded-full font-semibold hover:shadow-lg hover:shadow-blue-400/30 transition"
+            className="inline-block px-8 py-3 bg-[#b959f4] text-[#191f36] rounded-full font-semibold hover:shadow-lg hover:shadow-blue-400/30 transition"
           >
             Read More
           </a>
