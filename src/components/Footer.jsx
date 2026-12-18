@@ -8,7 +8,7 @@ const Footer = () => {
           <p className="text-white text-sm sm:text-base">
             Copyright &copy; 2026 by{" "}
             <span className="text-[#d859f4] font-semibold">
-              @nimrakanwal567
+              @adeeltalat
             </span>{" "}
             | All Rights Reserved.
           </p>
