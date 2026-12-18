@@ -66,7 +66,8 @@ const Hero = () => {
 
         </div>
 
-        <Link
+        <div className="flex">
+          <Link
           to="/projects"
           download
           className="mt-8 px-8 py-3 bg-[#b959f4] text-[#191f36] rounded-full font-semibold text-lg shadow-lg shadow-blue-500/30 hover:shadow-none transition"
@@ -83,6 +84,7 @@ const Hero = () => {
         >
           Download CV
         </a>
+        </div>
 
       </div>
 
