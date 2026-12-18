@@ -66,24 +66,24 @@ const Hero = () => {
 
         </div>
 
-        <div className="flex">
+        <div className="flex gap-6">
           <Link
-          to="/projects"
-          download
-          className="mt-8 px-8 py-3 bg-[#b959f4] text-[#191f36] rounded-full font-semibold text-lg shadow-lg shadow-blue-500/30 hover:shadow-none transition"
-        >
-          My Projects
-        </Link>
+            to="/projects"
+            download
+            className="mt-8 px-8 py-3 bg-[#b959f4] text-[#191f36] rounded-full font-semibold text-lg shadow-lg shadow-blue-500/30 hover:shadow-none transition"
+          >
+            My Projects
+          </Link>
 
-        {/* Download CV */}
-        
-        <a
-          href="/Adeela-CV.pdf"
-          download
-          className="mt-8 px-8 py-3 bg-[#b959f4] text-[#191f36] rounded-full font-semibold text-lg shadow-lg shadow-blue-500/30 hover:shadow-none transition"
-        >
-          Download CV
-        </a>
+          {/* Download CV */}
+          
+          <a
+            href="/Adeela-CV.pdf"
+            download
+            className="mt-8 px-8 py-3 bg-[#b959f4] text-[#191f36] rounded-full font-semibold text-lg shadow-lg shadow-blue-500/30 hover:shadow-none transition"
+          >
+            Download CV
+          </a>
         </div>
 
       </div>
